@@ -1,0 +1,212 @@
+topic_id,topic,level,condition,prompt,lesson_text,word_count,in_range,has_code,model_version,output_tokens,thinking_tokens,error
+1,Variables and data types,Beginner,A,"Explain Variables and data types in Python to a beginner learner who has no prior programming experience.
+Write between 150 and 250 words.","Imagine you are organizing a room using labeled storage boxes. 
+
+In Python, a **variable** is like one of those boxes. You give the box a name, and it holds information for you so you can easily find and use it later. For example, writing `age = 25` creates a box named `age` that holds the number 25.
+
+**Data types** simply describe *what kind* of thing is inside that box. Python needs to know this so it knows what it can do with the information. The four most common types are:
+
+1. **Strings (`str`):** Plain text, always wrapped in quotation marks.  
+   *Example:* `name = ""Alice""`
+2. **Integers (`int`):** Whole numbers without decimals, used for counting.  
+   *Example:* `items = 3`
+3. **Floats (`float`):** Numbers that include a decimal point.  
+   *Example:* `price = 9.99`
+4. **Booleans (`bool`):** A simple yes/no value that can only be `True` or `False`.  
+   *Example:* `is_logged_in = True`
+
+The great thing about Python is that it is beginner-friendly. You don’t have to tell Python which data type you are using ahead of time; it is smart enough to look at what you put inside the variable and figure it out automatically!",192,True,False,gemini-3.8-flash,307,1012,
+1,Variables and data types,Beginner,B,"Explain Variables and data types in Python to a beginner learner who has no prior programming experience.
+Write between 150 and 250 words, using exactly this structure:
+
+1. Learning objectives: 2–3 things the learner will be able to do after reading.
+2. Key terminology: define the 3–5 most important terms for this topic in simple language.
+3. Definition: explain what Variables and data types is and why it is used.
+4. Example: one simple Python example, with a short explanation of what it does.
+5. Summary: 2–3 sentences recapping the main ideas.","### 1. Learning objectives
+* Create and name variables to store information in Python.
+* Identify basic data types, such as text and numbers.
+
+### 2. Key terminology
+* **Variable:** A labeled container used to store data in computer memory.
+* **Data Type:** The category of a value, which tells Python how to handle it.
+* **String (`str`):** Text data surrounded by quotation marks.
+* **Integer (`int`):** A positive or negative whole number without decimals.
+
+### 3. Definition
+Variables are like labeled storage boxes in your computer’s memory. You use them to save information so your program can remember, modify, and reuse it later. Data types define what kind of content is inside the box—such as words or numbers. Python needs data types to know what operations make sense, like doing math with numbers rather than text.
+
+### 4. Example
+```python
+player_name = ""Alex""
+score = 50
+```
+This code creates two variables: `player_name` holds text (a string), and `score` holds a whole number (an integer). Python automatically detects and assigns the correct data type for each.
+
+### 5. Summary
+Variables give names to data so programs can easily store and retrieve it. Data types ensure Python treats different values, like words and numbers, appropriately. Together, they form the essential building blocks for writing any program.",216,True,True,gemini-3.8-flash,301,1212,
+1,Variables and data types,Intermediate,A,"Explain Variables and data types in Python to an intermediate learner who already knows basic Python (variables, loops, functions) and wants a deeper understanding.
+Write between 150 and 250 words.","In Python, variables are not memory containers; they are **labels bound to object references** in the heap. When you write `x = [1, 2]`, Python creates a list object and binds the name `x` to its memory address. Assigning `y = x` doesn't copy the data—it aliases it, meaning both names point to the same object (verifiable via `x is y` or `id(x) == id(y)`).
+
+Understanding data types at an intermediate level requires mastering the distinction between **mutability** and **immutability**:
+
+*   **Immutable Types** (`int`, `float`, `str`, `tuple`, `frozenset`): Their internal state cannot change after creation. Operations like `x += 1` or string concatenation do not alter the original object; they create a *new* object and rebind the variable label to it. To optimize memory, Python often ""interns"" identical small integers and short strings.
+*   **Mutable Types** (`list`, `dict`, `set`): These allow in-place modification without changing their memory address. Because variables are references, passing a mutable object into a function allows that function to mutate the caller's data directly—a common source of bugs (e.g., mutable default arguments).
+
+Finally, Python is **dynamically, strongly typed**. ""Dynamic"" means variable names lack fixed types—only the referenced objects have types, determined at runtime. ""Strong"" means types are strictly enforced; Python won't implicitly coerce types in invalid operations (like `""3"" + 3`). 
+
+Mastering this reference-based object model is the key to predicting Python's memory usage and side effects.",231,True,False,gemini-3.8-flash,359,694,
+1,Variables and data types,Intermediate,B,"Explain Variables and data types in Python to an intermediate learner who already knows basic Python (variables, loops, functions) and wants a deeper understanding.
+Write between 150 and 250 words, using exactly this structure:
+
+1. Learning objectives: 2–3 things the learner will be able to do after reading.
+2. Key terminology: define the 3–5 most important terms for this topic in simple language.
+3. Definition: explain what Variables and data types is and why it is used.
+4. Example: one simple Python example, with a short explanation of what it does.
+5. Summary: 2–3 sentences recapping the main ideas.","**1. Learning objectives:**
+* Differentiate between variable names and the objects they reference in memory.
+* Predict program behavior based on object mutability versus immutability.
+
+**2. Key terminology:**
+* **Object Reference:** A name binding (pointer) connecting a variable to an object in memory.
+* **Mutability:** The ability of an object's internal state to change after creation (e.g., mutable lists vs. immutable tuples).
+* **Dynamic Typing:** A runtime mechanism where types belong to values, not variable names.
+
+**3. Definition:**
+In Python, variables are not labeled boxes holding data; they are reference pointers attached to objects. Every object has an identity (`id()`), a type (`type()`), and a value. Understanding this model is critical for avoiding unintended data mutations and memory bugs when passing data through your codebase.
+
+**4. Example:**
+```python
+x = [1, 2]
+y = x
+y.append(3)
+print(x)  # Output: [1, 2, 3]
+```
+*Explanation:* `y = x` binds `y` to the exact same list object referenced by `x`. Because lists are mutable, modifying the object via `y` affects `x`.
+
+**5. Summary:**
+Python treats all data types as objects, while variables act strictly as references to those objects. Recognizing the difference between mutable and immutable data types governs how values persist across assignments and functions. This deeper mental model helps you write predictable, bug-free code.",214,True,True,gemini-3.8-flash,324,709,
+15,Binary search,Beginner,A,"Explain Binary search in Python to a beginner learner who has no prior programming experience.
+Write between 150 and 250 words.","Imagine playing a game where you guess a secret number between 1 and 100. If you guess 50 and are told ""higher,"" you instantly eliminate numbers 1 through 50. Next, you might guess 75. By cutting the remaining possibilities in half every single turn, you find the answer fast.
+
+This strategy is called **Binary Search**. In programming, it is a quick method used to find a specific item within a list.
+
+There is one important rule: **the list must already be sorted** in order (like words in a dictionary or numbers from lowest to highest).
+
+Here is how it works step-by-step:
+1. Python checks the exact middle item of the list.
+2. If that item is what you are looking for, you are done!
+3. If your target is smaller than the middle item, Python throws away the entire right half and repeats the process on the left half.
+4. If your target is bigger, it throws away the left half and searches the right.
+5. It keeps cutting the remaining list in half until it finds the target.
+
+Why does this matter? If you search a list of 1,000,000 items one by one, it could take a million steps. Binary search will find it in around 20 steps!",209,True,False,gemini-3.8-flash,279,775,
+15,Binary search,Beginner,B,"Explain Binary search in Python to a beginner learner who has no prior programming experience.
+Write between 150 and 250 words, using exactly this structure:
+
+1. Learning objectives: 2–3 things the learner will be able to do after reading.
+2. Key terminology: define the 3–5 most important terms for this topic in simple language.
+3. Definition: explain what Binary search is and why it is used.
+4. Example: one simple Python example, with a short explanation of what it does.
+5. Summary: 2–3 sentences recapping the main ideas.","### 1. Learning objectives
+After reading, you will be able to:
+- Explain how binary search finds values.
+- Identify the main requirement for using binary search.
+- Read a simple Python binary search program.
+
+### 2. Key terminology
+- **Sorted list:** Data arranged in order (such as numbers from lowest to highest).
+- **Target:** The specific value you want to find.
+- **Index:** The position of an item in a list (Python starts counting at 0).
+
+### 3. Definition
+Binary search is a fast method for finding an item in a sorted list. Imagine opening a dictionary in the exact middle: you check if your word comes before or after, then throw away the half you don't need. Binary search does this repeatedly, making it far faster than checking items one by one.
+
+### 4. Example
+```python
+def binary_search(numbers, target):
+    low, high = 0, len(numbers) - 1
+    while low <= high:
+        mid = (low + high) // 2
+        if numbers[mid] == target:
+            return mid  # Found!
+        elif numbers[mid] < target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+
+
+print(binary_search([10, 20, 30, 40, 50], 40))  # Output: 3
+```
+This script checks the middle number, cuts the remaining list in half each step, and returns position `3`.
+
+### 5. Summary
+Binary search efficiently finds a target by repeatedly dividing a search area in half. It only works if your data is already sorted. This technique saves massive amounts of time when working with large collections of data.",252,False,True,gemini-3.8-flash,390,1232,
+15,Binary search,Intermediate,A,"Explain Binary search in Python to an intermediate learner who already knows basic Python (variables, loops, functions) and wants a deeper understanding.
+Write between 150 and 250 words.","Binary search is an efficient $O(\log n)$ algorithm for finding a target value within a **strictly sorted** array. Unlike linear search—which inspects elements sequentially in $O(n)$ time—binary search repeatedly halves the search space using a divide-and-conquer approach.
+
+The mechanics rely on two pointers, `low` and `high`, to track the active search window:
+
+```python
+def binary_search(arr: list[int], target: int) -> int:
+    low, high = 0, len(arr) - 1
+
+    while low <= high:
+        mid = (low + high) // 2  # Find the midpoint
+
+        if arr[mid] == target:
+            return mid  # Target found
+        elif arr[mid] < target:
+            low = mid + 1  # Target is in the right half
+        else:
+            high = mid - 1  # Target is in the left half
+
+    return -1  # Target not present
+```
+
+### Key Nuances for Intermediate Developers:
+
+1. **Loop Invariant (`low <= high`):** Using `<=` ensures you evaluate the window even when it shrinks to a single element (`low == high`).
+2. **Offsetting the Midpoint:** Updating pointers to `mid + 1` or `mid - 1` avoids infinite loops by excluding the already-tested midpoint.
+3. **Logarithmic Scaling:** In a list of $1,000,000$ items, binary search needs at most $\approx 20$ comparisons ($\log_2 10^6 \approx 20$), whereas linear search could take all $1,000,000$.
+4. **Python's `bisect` Module:** For production code, use Python’s built-in `bisect` module (`bisect.bisect_left`), which implements this algorithm in optimized C.",227,True,True,gemini-3.8-flash,413,1030,
+15,Binary search,Intermediate,B,"Explain Binary search in Python to an intermediate learner who already knows basic Python (variables, loops, functions) and wants a deeper understanding.
+Write between 150 and 250 words, using exactly this structure:
+
+1. Learning objectives: 2–3 things the learner will be able to do after reading.
+2. Key terminology: define the 3–5 most important terms for this topic in simple language.
+3. Definition: explain what Binary search is and why it is used.
+4. Example: one simple Python example, with a short explanation of what it does.
+5. Summary: 2–3 sentences recapping the main ideas.","### 1. Learning objectives
+* Implement iterative binary search in Python.
+* Identify the prerequisite (sorted data) required for the algorithm.
+* Explain why logarithmic time complexity outperforms linear search.
+
+### 2. Key terminology
+* **Sorted collection:** Elements arranged in sequential order; mandatory for binary search.
+* **Pointers:** Variables (`low`, `high`, `mid`) that track the current search boundaries.
+* **Divide and conquer:** An algorithmic strategy that repeatedly splits a problem into smaller halves.
+* **$O(\log n)$:** Logarithmic time complexity, meaning operations grow slowly as dataset size doubles.
+
+### 3. Definition
+Binary search is an algorithm that finds the position of a target value within a sorted list. Instead of evaluating items sequentially, it inspects the middle element and discards the irrelevant half. It is used to execute extremely fast searches across large datasets.
+
+### 4. Example
+```python
+def binary_search(arr, target):
+    low, high = 0, len(arr) - 1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+```
+This function compares `target` to `arr[mid]`, shifting `low` or `high` to halve the search space each iteration until the index is found or boundaries cross.
+
+### 5. Summary
+Binary search rapidly locates elements by eliminating half the remaining possibilities in every step. Its $O(\log n)$ efficiency vastly outperforms linear search on large inputs. Always verify that your data is sorted before using this technique.",246,True,True,gemini-3.8-flash,379,1440,
