@@ -1,0 +1,5 @@
+level,condition,within_word_limit,has_code_block,has_example_Y,code_runs_Y
+Beginner,A,100.0,60.0,93.3,100.0
+Beginner,B,80.0,100.0,100.0,100.0
+Intermediate,A,100.0,53.3,86.7,100.0
+Intermediate,B,93.3,100.0,100.0,100.0

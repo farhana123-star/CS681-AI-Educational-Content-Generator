@@ -1,0 +1,40 @@
+metric,level,n_pairs,mean_A,sd_A,mean_B,sd_B,p,note,diff_B_minus_A,p_holm
+Word count,Beginner,15,210.333,10.761,212.933,25.899,0.91,,2.6,1.0
+Word count,Intermediate,15,193.667,16.216,207.133,30.293,0.061,,13.467,1.0
+Word count,All,30,202.0,15.959,210.033,27.849,0.153,,8.033,1.0
+FK grade,Beginner,15,5.969,1.097,8.688,0.901,0.0,,2.719,0.002
+FK grade,Intermediate,15,11.131,1.372,12.663,1.375,0.003,,1.533,0.081
+FK grade,All,30,8.55,2.895,10.676,2.322,0.0,,2.126,0.0
+FK grade (raw),Beginner,15,6.42,1.177,8.763,0.885,0.0,,2.343,0.004
+FK grade (raw),Intermediate,15,11.492,1.425,12.663,1.375,0.026,,1.171,0.716
+FK grade (raw),All,30,8.956,2.882,10.713,2.286,0.0,,1.757,0.0
+Clarity,Beginner,15,4.933,0.258,5.0,0.0,0.317,,0.067,1.0
+Clarity,Intermediate,15,4.533,0.516,4.8,0.414,0.102,,0.267,1.0
+Clarity,All,30,4.733,0.45,4.9,0.305,0.059,,0.167,1.0
+Relevance,Beginner,15,5.0,0.0,5.0,0.0,,all differences zero (no test possible),0.0,
+Relevance,Intermediate,15,5.0,0.0,5.0,0.0,,all differences zero (no test possible),0.0,
+Relevance,All,30,5.0,0.0,5.0,0.0,,all differences zero (no test possible),0.0,
+Pedagogical alignment,Beginner,15,4.667,0.488,4.6,0.507,0.655,,-0.067,1.0
+Pedagogical alignment,Intermediate,15,4.267,0.458,3.667,0.488,0.007,,-0.6,0.2
+Pedagogical alignment,All,30,4.467,0.507,4.133,0.681,0.012,,-0.333,0.36
+% claims correct,Beginner,15,93.333,11.443,95.0,14.015,0.705,,1.667,1.0
+% claims correct,Intermediate,15,86.667,18.581,95.0,10.351,0.16,,8.333,1.0
+% claims correct,All,30,90.0,15.536,95.0,12.106,0.193,,5.0,1.0
+Misleading claims per lesson,Beginner,15,0.267,0.458,0.2,0.561,0.705,,-0.067,1.0
+Misleading claims per lesson,Intermediate,15,0.533,0.743,0.133,0.352,0.084,,-0.4,1.0
+Misleading claims per lesson,All,30,0.4,0.621,0.167,0.461,0.124,,-0.233,1.0
+Errors per lesson,Beginner,15,0.0,0.0,0.0,0.0,,all differences zero (no test possible),0.0,
+Errors per lesson,Intermediate,15,0.0,0.0,0.067,0.258,0.317,,0.067,1.0
+Errors per lesson,All,30,0.0,0.0,0.033,0.183,0.317,,0.033,1.0
+CLIP (concepts),Beginner,15,16.922,2.494,18.415,1.934,0.151,,1.493,1.0
+CLIP (concepts),Intermediate,15,18.419,2.759,18.035,2.444,0.454,,-0.385,1.0
+CLIP (concepts),All,30,17.671,2.694,18.225,2.174,0.622,,0.554,1.0
+CLIP (scene),Beginner,15,25.465,4.403,25.326,4.12,0.934,,-0.139,1.0
+CLIP (scene),Intermediate,15,24.344,2.694,25.018,4.091,0.443,,0.674,1.0
+CLIP (scene),All,30,24.905,3.632,25.172,4.037,0.651,,0.267,1.0
+Image clarity,Beginner,15,4.333,0.617,4.333,0.617,1.0,,0.0,1.0
+Image clarity,Intermediate,15,4.2,0.676,4.667,0.488,0.052,,0.467,1.0
+Image clarity,All,30,4.267,0.64,4.5,0.572,0.144,,0.233,1.0
+Image relevance,Beginner,15,3.8,0.676,3.6,0.632,0.257,,-0.2,1.0
+Image relevance,Intermediate,15,3.333,0.816,3.8,0.561,0.124,,0.467,1.0
+Image relevance,All,30,3.567,0.774,3.7,0.596,0.432,,0.133,1.0

@@ -1,0 +1,6 @@
+criterion,n,exact_agreement_%,within_1_point_%,weighted_kappa
+clarity,10,50.0,100.0,0.0
+relevance,10,70.0,100.0,0.0
+pedagogical_alignment,10,40.0,100.0,0.3
+visual_clarity,10,30.0,90.0,0.09
+relevance_to_lesson,10,30.0,90.0,-0.14

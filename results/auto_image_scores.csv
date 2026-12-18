@@ -1,0 +1,61 @@
+gen_id,clip_concepts,clip_scene,tokens_concepts,tokens_scene,concepts_text,clip_model,device
+T01_BEG_B,20.96,20.26,12,33,"Basic Python variables, Data types, Storing information",openai/clip-vit-large-patch14,cuda
+T01_INT_A,21.69,25.57,21,23,"Variables as labels, Mutable versus immutable, Dynamic and strong typing, Memory model",openai/clip-vit-large-patch14,cuda
+T01_INT_B,21.73,27.41,18,33,"Variables as references, Mutable data types, Memory management, Object mutability",openai/clip-vit-large-patch14,cuda
+T02_BEG_A,18.93,29.96,12,31,"conditional statements, making decisions, if elif else",openai/clip-vit-large-patch14,cuda
+T02_INT_A,17.42,21.68,20,27,"short circuit evaluation, pythonic truthiness, dispatch dictionaries, guard clauses",openai/clip-vit-large-patch14,cuda
+T02_INT_B,18.21,23.02,23,26,"Truthiness and short-circuit evaluation, Python ternary operators, Match-case structures, Conditional logic optimization",openai/clip-vit-large-patch14,cuda
+T03_BEG_A,16.01,23.08,13,30,"while loop, repeating conditions, counting down, infinite loop",openai/clip-vit-large-patch14,cuda
+T03_BEG_B,18.48,24.72,14,24,"automatic repetition, loop condition, stopping rule, infinite loops",openai/clip-vit-large-patch14,cuda
+T03_INT_A,15.19,25.47,18,29,"Conditional iteration loops, Runtime state management, Infinite loop prevention, Control flow keywords",openai/clip-vit-large-patch14,cuda
+T03_INT_B,15.18,29.28,13,22,"Conditional iteration, Infinite loops, Sentinel values, While loops",openai/clip-vit-large-patch14,cuda
+T04_BEG_A,14.75,32.26,15,27,"For loop, Repeating tasks, List of items, Automating chores",openai/clip-vit-large-patch14,cuda
+T04_BEG_B,19.39,18.75,18,20,"for loop basics, automating repetitive tasks, iterating sequences, Python programming",openai/clip-vit-large-patch14,cuda
+T04_INT_A,21.49,21.83,25,37,"Python iterators and protocol, Looping with unpacking, Using enumerate and zip, List comprehensions for performance",openai/clip-vit-large-patch14,cuda
+T05_BEG_A,19.41,19.04,18,21,"Python strings, String concatenation, Changing text case, Extracting string pieces",openai/clip-vit-large-patch14,cuda
+T05_BEG_B,17.86,29.09,16,30,"Python text strings, String manipulation, Built-in methods, Combining text",openai/clip-vit-large-patch14,cuda
+T05_INT_A,13.23,27.58,22,33,"immutable string memory, efficient slicing syntax, advanced text formatting, regular expressions matching",openai/clip-vit-large-patch14,cuda
+T05_INT_B,20.64,22.47,21,28,"immutable string operations, advanced string slicing, f string formatting, method chaining",openai/clip-vit-large-patch14,cuda
+T06_BEG_A,21.65,24.93,15,18,"reusable code block, defining with def, calling functions, function arguments",openai/clip-vit-large-patch14,cuda
+T06_BEG_B,16.14,31.02,15,30,"Python functions, Reusable code blocks, Defining and calling, Passing arguments",openai/clip-vit-large-patch14,cuda
+T06_INT_A,18.02,26.03,20,35,"First-class functions, Variable scope rule, Argument unpacking, Lambda expressions, Function decorators",openai/clip-vit-large-patch14,cuda
+T06_INT_B,16.43,27.22,16,23,"First-class functions, Variable arguments, Scope and LEGB, Closures",openai/clip-vit-large-patch14,cuda
+T07_INT_A,22.45,21.83,19,37,"Pointer arrays, Dynamic over-allocation, List comprehensions, Mutable aliasing",openai/clip-vit-large-patch14,cuda
+T07_INT_B,19.31,20.0,21,31,"list mutability and slicing, memory reference allocation, efficient list comprehensions, dynamic array structures",openai/clip-vit-large-patch14,cuda
+T08_BEG_B,19.85,30.56,23,20,"Mutable and immutable data, Variable aliasing in memory, Shared object modification, Python memory management",openai/clip-vit-large-patch14,cuda
+T08_INT_A,17.38,26.14,22,33,"variables as labels, mutable versus immutable, aliasing in memory, creating shallow copies",openai/clip-vit-large-patch14,cuda
+T08_INT_B,18.31,31.06,21,26,"Mutable and immutable objects, Memory references, Variable aliasing, In-place modification",openai/clip-vit-large-patch14,cuda
+T09_BEG_A,16.65,19.76,19,36,"recursion in programming, function calls itself, the recursive step, the base case",openai/clip-vit-large-patch14,cuda
+T09_INT_A,20.44,21.54,19,29,"recursive function, call stack frames, base case stopping, immutable state arguments",openai/clip-vit-large-patch14,cuda
+T09_INT_B,19.47,19.84,20,29,"Recursive function calls, Base case condition, Call stack memory, Self-similar sub problems",openai/clip-vit-large-patch14,cuda
+T10_BEG_A,10.64,25.23,18,33,"Python dictionaries, Key value pairs, Descriptive labels, Mutable data",openai/clip-vit-large-patch14,cuda
+T10_BEG_B,17.5,24.39,14,33,"Python dictionaries, Key value pairs, Accessing dictionary data",openai/clip-vit-large-patch14,cuda
+T10_INT_A,21.33,24.73,18,28,"Hash table mechanics, Hashable keys, Safe missing key handling, Dictionary comprehensions",openai/clip-vit-large-patch14,cuda
+T10_INT_B,15.88,25.67,18,24,"Key-value pairs, Dictionary methods, Hash table performance, Fast data retrieval",openai/clip-vit-large-patch14,cuda
+T11_BEG_A,16.31,29.52,17,29,"Python exceptions, Try and except blocks, Safety assertions, Error handling",openai/clip-vit-large-patch14,cuda
+T11_BEG_B,19.31,25.67,15,31,"Exceptions and errors, Try and except blocks, Code assertions",openai/clip-vit-large-patch14,cuda
+T11_INT_A,20.48,27.6,21,29,"Handling runtime exceptions, Try except blocks, Internal debugging assertions, Preventing sudden crashes",openai/clip-vit-large-patch14,cuda
+T11_INT_B,16.2,25.99,14,19,"Runtime error handling, Custom exceptions, Internal assertions",openai/clip-vit-large-patch14,cuda
+T12_BEG_A,17.39,30.65,15,29,"Python Class blueprint, Object creation, Instance traits, Init setup function",openai/clip-vit-large-patch14,cuda
+T12_INT_B,16.3,32.76,21,27,"Python classes and objects, Instance attributes and methods, The initialization method, Object state and self",openai/clip-vit-large-patch14,cuda
+T13_BEG_A,16.26,20.5,14,29,"Inheritance in Python, Parent class, Child class, Code reuse",openai/clip-vit-large-patch14,cuda
+T13_BEG_B,21.39,28.99,18,35,"Python inheritance basics, Parent and child classes, Code reuse, Object-oriented programming",openai/clip-vit-large-patch14,cuda
+T13_INT_A,16.8,20.11,22,33,"Parent and child classes, Code reuse with inheritance, Using super function, Method overriding and MRO",openai/clip-vit-large-patch14,cuda
+T14_BEG_A,17.8,30.88,19,30,"Big-O notation, Constant time lookup, Linear time search, Algorithm efficiency",openai/clip-vit-large-patch14,cuda
+T14_BEG_B,19.13,25.53,17,34,"Big-O notation, Input size scaling, Algorithm efficiency, Constant time",openai/clip-vit-large-patch14,cuda
+T14_INT_A,15.66,26.61,19,33,"Big-O notation, Growth rates, Constant versus linear time, Python data structures",openai/clip-vit-large-patch14,cuda
+T14_INT_B,23.46,26.01,16,25,"Time complexity, Big-O notation, Algorithm efficiency, Data scaling",openai/clip-vit-large-patch14,cuda
+T15_BEG_A,17.07,20.74,17,27,"Binary search, Sorted list requirement, Middle item comparison, Cutting work in half",openai/clip-vit-large-patch14,cuda
+T15_BEG_B,17.03,22.28,17,26,"sorted list, finding the midpoint, halving search range, efficient algorithm",openai/clip-vit-large-patch14,cuda
+T15_INT_A,18.16,20.99,19,28,"Sorted list, Halving search space, Pointer management, Logarithmic time complexity",openai/clip-vit-large-patch14,cuda
+T01_BEG_A,16.1,25.83,19,38,"Computer memory variables, Data types, Integers and floats, String text values",openai/clip-vit-large-patch14,cuda
+T02_BEG_B,17.02,21.15,12,21,"Conditional statements, Making decisions, Branching program paths",openai/clip-vit-large-patch14,cuda
+T04_INT_B,16.19,21.38,18,24,"Iterator protocol, Generator expressions, Enumerate and zip, Iterable objects",openai/clip-vit-large-patch14,cuda
+T07_BEG_A,19.22,26.31,16,24,"Python lists, Square brackets, Zero-based indexing, Adding items",openai/clip-vit-large-patch14,cuda
+T08_BEG_A,15.64,23.29,22,28,"Computer memory houses, Mutable versus immutable, Python lists, Aliasing and nicknames",openai/clip-vit-large-patch14,cuda
+T09_BEG_B,14.71,20.22,15,35,"recursion in programming, base stopping case, recursive function step",openai/clip-vit-large-patch14,cuda
+T12_BEG_B,20.8,27.0,15,30,"Classes as blueprints, Objects as instances, Attributes and methods",openai/clip-vit-large-patch14,cuda
+T12_INT_A,16.55,27.45,22,22,"Classes as blueprints, Objects and instances, Constructors and initialization, Encapsulation and inheritance",openai/clip-vit-large-patch14,cuda
+T13_INT_B,17.21,23.51,17,26,"Class inheritance, Method overriding, Parent and child classes, Code reusability",openai/clip-vit-large-patch14,cuda
+T15_INT_B,16.0,19.65,22,30,"Sorted dataset requirement, Pointer boundary tracking, Logarithmic time complexity, Halving search interval",openai/clip-vit-large-patch14,cuda
+T07_BEG_B,16.65,30.26,13,32,"Python lists, storing multiple items, positional index numbers",openai/clip-vit-large-patch14,cuda
