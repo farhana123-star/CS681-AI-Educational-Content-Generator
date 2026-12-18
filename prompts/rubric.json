@@ -1,0 +1,55 @@
+{
+  "status": "FROZEN before any experimental outputs were generated",
+  "scale": "1-5; 2 and 4 are between the anchors",
+  "text": {
+    "clarity": {
+      "1": "Confusing; terms used without explanation; hard to follow",
+      "3": "Mostly understandable; a few unclear sentences or unexplained terms",
+      "5": "Every sentence clear; all terms explained; logical flow"
+    },
+    "relevance": {
+      "1": "Mostly off-topic, or the wrong scope",
+      "3": "On topic, but includes unneeded material or misses an important part",
+      "5": "Fully focused on the topic; covers the core idea; nothing unneeded"
+    },
+    "pedagogical_alignment": {
+      "1": "Wrong level (too advanced or too trivial); nothing helps the learner understand",
+      "3": "Roughly the right level, with some mismatch; limited support for understanding",
+      "5": "Pitched exactly at the stated level; explains why, not just what; uses an example well"
+    }
+  },
+  "factual_accuracy": {
+    "method": "List 3-6 key technical claims per lesson; check each against reference_lectures",
+    "labels": {
+      "Correct": "Matches the reference",
+      "Misleading": "Technically wrong simplification (e.g. 'a variable is a container')",
+      "Error": "Plainly false"
+    },
+    "reported_as": [
+      "% correct claims",
+      "number of errors per condition"
+    ],
+    "code_check": "Run every code example: does it run, and does it do what the lesson says?"
+  },
+  "image": {
+    "visual_clarity": {
+      "1": "Cluttered or garbled; hard to tell what it shows",
+      "3": "Clear main subject, with some clutter or artifacts",
+      "5": "Clean, simple, understandable at a glance"
+    },
+    "relevance_to_lesson": {
+      "1": "Unrelated to the lesson",
+      "3": "A loose metaphor that needs explaining",
+      "5": "Clearly shows the lesson's main idea"
+    }
+  },
+  "procedure": [
+    "Two raters score independently; no discussion until both finish",
+    "Random IDs, shuffled order, A/B hidden, markdown symbols removed",
+    "Image clarity rated on the image alone; image relevance rated with its lesson",
+    "Final score = mean of the two raters; agreement reported as weighted Cohen's kappa"
+  ],
+  "change_log": [
+    "2026-12-04: Single rater (Farhana Afroz) instead of two; the co-author was unavailable. This matches the proposal ('self-rated against a fixed rubric'). Inter-rater kappa replaced by a test-retest check: 10 lessons + 10 images re-rated blind under new IDs. Fact-check limited to up to 4 key claims per lesson. Rubric criteria and anchors unchanged."
+  ]
+}
