@@ -1,0 +1,22 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "google-genai": "3.7.0",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "textstat": "0.7.13",
+  "scikit-learn": "1.6.1",
+  "openpyxl": "3.1.5",
+  "matplotlib": "3.10.0",
+  "torch": "2.14.1+cpu",
+  "transformers": "5.24.0",
+  "diffusers": "0.43.0",
+  "streamlit": "not installed in this session",
+  "text_model": "gemini-3.5-flash-lite",
+  "extract_model": "gemini-3.5-flash-lite",
+  "image_model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "clip_model": "openai/clip-vit-large-patch14",
+  "prompts_sha256": "78615be2820234ccaf73b235a0733fd0717f8df1e79ddd52aadec299ea323e86",
+  "recorded_utc": "2026-12-05 05:16:39"
+}
